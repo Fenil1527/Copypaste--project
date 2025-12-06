@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Copy-Paste Helper</title>
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+        <i class="fa-solid fa-clipboard-check"></i>
+            </div>
+            <h2> Clip Board </h2>
+        </header>
+
+        <textarea id="textBox" placeholder="Type here..."></textarea>
+
+        <div class="button-group">
+
+            <button id="copyBtn" class="btn copy">Copy</button>
+
+            <button id="pasteBtn" class="btn paste">Paste</button>
+
+        </div>
+
+        <p id="statusMsg" class="ready">Ready to Copy and Paste</p>
+
+        <div id="history">
+
+            <ul id ="historylist"></ul>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://kit.fontawesome.com/872d27d0ea.js" crossorigin="anonymous"></script>
+
+</body>
+
+</html>
